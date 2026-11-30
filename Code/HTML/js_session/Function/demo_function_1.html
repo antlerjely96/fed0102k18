@@ -1,0 +1,67 @@
+<!-- Khai báo phiên bản html5 -->
+<!DOCTYPE html>
+<html lang="en">
+<!-- head -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    </script>
+</head>
+<body>
+    <!-- Internal JS -->
+    <script>
+        /* 
+            1. Nhập 2 số a, b từ bàn phím.
+            Tính +, -, *, / của 2 số
+        */
+        function nhap(id){
+            var a = Number(document.getElementById(id).value);
+            return a;
+        }
+
+        function tinhTong(a, b){
+            var tong = a + b;
+            document.getElementById("result_tong").innerHTML = "a + b = " + tong;
+        }
+
+        function tinhHieu(a, b){
+            var hieu = a - b;
+            document.getElementById("result_hieu").innerHTML = "a - b = " + hieu;
+        }
+        
+        function tinhTich(a, b){
+            var tich = a * b;
+            document.getElementById("result_tich").innerHTML = "a * b = " + tich;
+        }
+
+        function tinhThuong(a, b){
+            if(b == 0){
+                document.getElementById("result_thuong").innerHTML = "Khong the chia";
+            } else {
+                var thuong = a / b;
+                document.getElementById("result_thuong").innerHTML = "a / b = " + thuong;
+            }
+        }
+
+        function main(){
+            var a = nhap("number_a");
+            var b = nhap("number_b");
+            tinhTong(a, b);
+            tinhHieu(a, b);
+            tinhTich(a, b);
+            tinhThuong(a, b);
+        }
+    </script>
+
+    <!-- Tạo form để nhập dữ liệu -->
+    <form>
+        a: <input type="text" id="number_a"><br>
+        b: <input type="text" id="number_b"><br>
+        <button type="button" onclick="main()">Tính</button><br>
+        <span id="result_tong"></span><br>
+        <span id="result_hieu"></span><br>
+        <span id="result_tich"></span><br>
+        <span id="result_thuong"></span><br>
+    </form>
+</body>
