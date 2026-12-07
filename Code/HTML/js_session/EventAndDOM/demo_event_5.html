@@ -10,6 +10,12 @@
 </head>
 <body>
     <!-- Internal JS -->
+    <form>
+        a: <input type="number" id="number_a"><br>
+        <button type="button" onclick="tinh()">Submit</button><br>
+        <span id="ketQua"></span>
+    </form>
+
     <script>
         /* 
             5. Nhập a số nguyên từ bàn phím.
@@ -21,8 +27,19 @@
             8. Nhập số nguyên b từ bàn phím. Hiển thị b số đầu tiên
             của chuỗi Fibonacci
         */
-        
+        /*
+            5. C1: dùng getElementById
+        */
+        function tinh(){
+            let a = Number(document.getElementById("number_a").value);
+            let tong = 0;
+            for(var i = 0; i < a; i++){
+                if(i % 2 == 0){
+                    tong += i;
+                }
+            }
+            document.getElementById("ketQua").innerHTML = "Tong cac so chan tu 1 -> n: " + tong;
+        }
+
     </script>
-    
-    
 </body>

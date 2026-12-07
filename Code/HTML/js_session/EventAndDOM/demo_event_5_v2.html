@@ -1,0 +1,52 @@
+<!-- Khai báo phiên bản html5 -->
+<!DOCTYPE html>
+<html lang="en">
+<!-- head -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    </script>
+</head>
+<body>
+    <!-- Internal JS -->
+    <form>
+        a: <input type="number" id="number_a"><br>
+        <button>Submit</button><br>
+        <span id="result"></span>
+    </form>
+
+    <script>
+        /* 
+            5. Nhập a số nguyên từ bàn phím.
+            Tình tổng các số chẵn trong khoảng từ 1 -> n
+        */
+        /*
+            5. C1: dùng querySelector, addEventListener
+        */
+
+        // Lấy thẻ
+        let a_element = document.querySelector("#number_a");
+        // let btn_cal = document.querySelector("button");
+        let result_tag = document.querySelector("#result");
+        let form_cal = document.querySelector("form");
+        // Lắng nghe khi có xảy ra sự kiện => kích hoạt 1 function
+        form_cal.addEventListener("submit", () => {
+            //Chặn load lại trang
+            event.preventDefault();
+            // Lấy dữ liệu
+            let a_value = Number(a_element.value.trim());
+            if(a_value === "" || !Number.isInteger(a_value)){
+                alert("Phải nhập số nguyên");
+            } else {
+                let sum = 0;
+                for(let i = 1; i < a_value; i++){
+                    if(i % 2 == 0){
+                        sum += i;
+                    }
+                }
+                result_tag.textContent = "Tổng các số chẵn từ 1 -> a: " + sum;
+            }
+        });
+    </script>
+</body>

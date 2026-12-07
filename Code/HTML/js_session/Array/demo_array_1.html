@@ -1,0 +1,65 @@
+<!-- Khai báo phiên bản html5 -->
+<!DOCTYPE html>
+<html lang="en">
+<!-- head -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    </script>
+</head>
+<body>
+    <!-- Internal JS -->
+    <script>
+        /* 
+            Tính tổng của 10 số nguyên
+        */
+
+        //Khai báo mảng
+        const arr = [];
+        const arr1 = [1, 6, 8, 6, 7, 2, 1, 9, 12, 16];
+        //Lấy giá trị có index là 3 trong mảng
+        // alert(arr1[10]);
+        //Thêm phần tử mới vào cuối mảng: push(giá trị cần thêm)
+        arr1.push("end");
+        //Thêm phần tử mới vào đầu mảng: unshift(Giá trị cần thêm)
+        arr1.unshift("start");
+        //Truy xuất lần lượt giá trị của các phần tử:
+        //Chạy vòng lặp theo index bắt đầu từ 0
+        // for(let i = 0; i < arr1.length; i++){
+        //     alert(arr1[i]);
+        // }
+        //Xóa phần tử cuối mảng: pop()
+        arr1.pop();
+        //Xóa phần tử đầu mảng: shift()
+        arr1.shift();
+        //Truy xuất lần lượt giá trị của các phần tử:
+        //Chạy vòng lặp theo index bắt đầu từ 0
+        // for(let i = 0; i < arr1.length; i++){
+        //     alert(arr1[i]);
+        // }
+        //Thêm vào vị trí bất kỳ: spilce(index cần thêm, số phần tử bị xóa sau index được thêm, giá trị được thêm vào)
+        arr1.splice(3, 6, "index 3");
+        //Chạy vòng lặp theo index bắt đầu từ 0
+        // for(let i = 0; i < arr1.length; i++){
+        //     alert(arr1[i]);
+        // }
+        //Xóa phần tử ở vị trí bất kỳ: splice(index cần xóa, số phần tử bị xóa)
+        arr1.splice(3, 1);
+        //Chạy vòng lặp theo index bắt đầu từ 0
+        // for(let i = 0; i < arr1.length; i++){
+        //     alert(arr1[i]);
+        // }
+        // Tìm vị trí của 1 phần tử: indexOf(giá trị phần tử cần tìm)
+        // Nếu phần tử tồn tại trong mảng => trả về index của phần tử
+        // Nếu phần tử không tồn tại trong mảng => trả về -1
+        alert(arr1.indexOf(6));
+        alert(arr1.indexOf(30));
+        // Tìm kiếm phần tử có mảng không: includes(giá trị cần tìm)
+        // Nếu phần tử tồn tại trong mảng => trả về True
+        // Nếu phần tử không tồn tại trong mảng => trả về False
+        alert(arr1.includes(6));
+        alert(arr1.includes(30));
+    </script>
+    
+</body>

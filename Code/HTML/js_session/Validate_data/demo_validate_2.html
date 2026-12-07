@@ -1,0 +1,48 @@
+<!-- Khai báo phiên bản html5 -->
+<!DOCTYPE html>
+<html lang="en">
+<!-- head -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    </script>
+</head>
+<body>
+    <!-- Đăng nhập -->
+    <form>
+        Email: <input type="email" id="email"><br>
+        Password: <input type="password" id="pwd"><br>
+        <button>Login</button><br>
+        <span id="log_email"></span><br>
+        <span id="log_password"></span>
+    </form>
+
+    <script>
+        // Lấy thẻ
+        let form_login = document.querySelector("form");
+        let email_tag = document.querySelector("#email");
+        let pwd_tag = document.querySelector("#pwd");
+        let log_email_tag = document.querySelector("#log_email");
+        let log_pwd_tag = document.querySelector("#log_password");
+        form_login.addEventListener("submit", () => {
+            event.preventDefault();
+            let email = email_tag.value;
+            let pwd = pwd_tag.value;
+            // Kiểm tra email || password trống hay không
+            if(email === "" & pwd !== ""){
+                log_email_tag.textContent = "Email bị bỏ trống";
+                log_pwd_tag.textContent = "";
+            } else if (email !== "" & pwd === ""){
+                log_pwd_tag.textContent = "Password bị bỏ trống";
+                log_email_tag.textContent = "";
+            } else if(email === "" & pwd === "") {
+                log_pwd_tag.textContent = "Password bị bỏ trống";
+                log_email_tag.textContent = "Email bị bỏ trống";
+            } else {
+                window.location.href = "result.html";
+            }
+            
+        });
+    </script>
+</body>

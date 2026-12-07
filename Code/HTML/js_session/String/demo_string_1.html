@@ -1,0 +1,44 @@
+<!-- Khai báo phiên bản html5 -->
+<!DOCTYPE html>
+<html lang="en">
+<!-- head -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    </script>
+</head>
+<body>
+    <!-- Internal JS -->
+    <script>
+        // Khai báo chuỗi
+        const string_1 = " Hello world abc, ";
+        // alert(string_1[0]);
+        // Lấy độ dài của chuỗi: Tên_chuỗi.length
+        // alert(string_1.length)
+        // Chuyển toàn bộ chuỗi sang viết thường: tên_chuỗi.toLowerCase()
+        const string_2 = string_1.toLowerCase();
+        alert(string_2);
+        // Chuyển toàn bộ chuỗi sang viết hoa: tên_chuỗi.toUpperCase()
+        alert(string_1.toUpperCase());
+        // Xóa dấu cách ở 2 đầu của chuỗi: tên_chuỗi.trim()
+        alert(string_1.trim());
+        // Xóa dấu cách ở đầu: tên_chuỗi.trimStrart()
+        alert(string_1.trimStart);
+        // Xóa dấu các ở cuối: tên_chuỗi.trimEnd()
+        alert(string_1.trimEnd());
+        // Chia chuỗi thành các mảng theo giá trị được truyền vào: tên_chuỗi.split("ký tự làm mốc phân chia", số phần tử được lấy);
+        string_1.split(" ");
+        string_1.split(" ", 1);
+        // Nối chuỗi từ mảng: join("giá dùng để ngăn cách các phần tử của mảng khi nối")
+        //Lấy ký tự tại index: tên_chuỗi[index] hoặc tên_chuỗi.charAt(index)
+        // Thay thế 1 chuỗi (lần xuất hiện đầu tiên) bằng 1 chuỗi khác: tên_chuỗi.replace("Giá trị gốc", "Giá trị thay thế")
+        // Thay thế 1 chuỗi (toàn bộ những lần xuất hiện) bằng 1 chuỗi khác: tên_chuỗi.replaceAll("Giá trị gốc", "Giá trị thay thế")
+        // Cắt chuỗi tại 1 vị trí nào đó: tên_chuỗi.slice(index cần cắt, vị trí dừng), vị trí dừng không được lấy
+        alert(string_1.slice(1, 5));
+        // Chuyển chuỗi thành số: Number(chuỗi)
+        // Chuyển chuỗi sang số nguyên: parseInt(chuỗi)
+        // Chuyển chuỗi sang số thực: parseFloat(chuỗi)
+    </script>
+    
+</body>
